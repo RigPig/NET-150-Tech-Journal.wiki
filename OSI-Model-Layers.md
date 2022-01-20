@@ -1,4 +1,3 @@
-# OSI Model
 Open Systems Interconnection 
 Provides a framework for certain things that have to happen with data before it is sent. Each layer has some sort of task dealing with certain data. 
 Data will be passed down between layers and each layer will add some sort of data to the packet being sent
