@@ -1,16 +1,9 @@
-OSI Model
+# OSI Model
 Open Systems Interconnection 
 Provides a framework for certain things that have to happen with data before it is sent. Each layer has some sort of task dealing with certain data. 
 Data will be passed down between layers and each layer will add some sort of data to the packet being sent
 At the end, the entire packet can be sent onto the network
 
-7. Application
-6. Presentation
-5. Session
-4. Transport
-3. Network
-2. Data Link
-1. Physical 
 
 Application Layer (Layer 7)
 The data that the computer is sending/receiving
