@@ -6,3 +6,4 @@ I made a useful subnetting table to show the bits in the subnet mask according t
 
 ![](https://files.catbox.moe/m421ty.png)
 
+For example, if 
