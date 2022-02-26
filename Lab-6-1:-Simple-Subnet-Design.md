@@ -4,4 +4,4 @@ If you must support X equal-sized subnets, how many bits do you need in your sub
 
 I use a useful subnetting table to show the bits in the subnet mask according to how many subnets I will need to make. 
 
-(https://files.catbox.moe/m421ty.png)
+![](https://files.catbox.moe/m421ty.png)
