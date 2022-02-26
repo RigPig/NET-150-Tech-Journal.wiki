@@ -6,4 +6,4 @@ I made a useful subnetting table to show the bits in the subnet mask according t
 
 ![](https://files.catbox.moe/m421ty.png)
 
-For example, if I am tasked with making 2 subnets, 
+For example, if I am tasked with making 2 subnets, I know my subnet mask will be /25, or 255.255.255.192.
