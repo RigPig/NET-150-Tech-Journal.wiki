@@ -1,3 +1,5 @@
+What is RIP routing?
+RIP, short for Routing Information Protocol, is one of the oldest distance-vector routing protocols used in computer networking. It's designed to help routers dynamically learn and share routing information within a local network or autonomous system.
 How do you enable RIPv2 on a router?
 
 Configuring RIP is easy. In the CLI config mode of the chosen router, the command "router rip" and then the command "version 2" will specify the configuration of RIP and its version. 
